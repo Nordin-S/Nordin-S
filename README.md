@@ -1,12 +1,7 @@
 <!-- About Me -->
 ## Hi there! 👋 I'm Nordin
 
-Passionate Developer | Tinkerer | Problem Solver
-
-<!-- Projects -->
-### Projects
-- [Space Shooter (space-pewpew) - Qt Application](https://github.com/Nordin-S/space-pewpew)
-- [Trackzy - MVC issue tracker](https://github.com/Nordin-S/trackzy)
+Passionate Developer, Data & Ai Engineer | Tinkerer | Problem Solver
 
 
 <!-- Get in Touch -->
